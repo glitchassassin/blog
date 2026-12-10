@@ -12,7 +12,7 @@ export function meta({ location, matches }: Route.MetaArgs) {
 	return generateSEOMeta({
 		title: 'Curriculum Vitae | Jon Winsley',
 		description:
-			'Professional resume and curriculum vitae of Jon Winsley, Senior Software Engineer.',
+			'Professional resume and curriculum vitae of Jon Winsley, Principal Architect.',
 		url,
 		type: 'website',
 	})
@@ -52,7 +52,7 @@ export default function CurriculumVitae() {
 								Jon Winsley
 							</h1>
 							<p className="mb-4 text-xl text-amber-700 dark:text-stone-200 print:text-lg print:text-gray-700">
-								Senior Software Engineer
+								Principal Architect
 							</p>
 
 							<div className="space-y-2 text-sm text-amber-800 dark:text-stone-300 print:text-gray-800">
@@ -187,8 +187,8 @@ export default function CurriculumVitae() {
 							approach to work across general IT, healthcare IT, software
 							development, and architecture roles. I love learning new systems
 							and technologies, but I'm equally interested in understanding the
-							people who use them. This combination helps me build solutions
-							that work well in the real world.
+							people who use them. By improving systems, I make the people around
+							me more effective.
 						</p>
 					</div>
 				</section>
@@ -245,11 +245,11 @@ export default function CurriculumVitae() {
 					</h2>
 
 					<div className="space-y-6 print:space-y-4">
-						{/* Senior Software Architect */}
+						{/* Principal Architect */}
 						<div className="border-l-4 border-amber-500 pl-6 dark:border-amber-400 print:border-gray-400">
 							<div className="mb-2 flex flex-col gap-1 md:flex-row md:items-center md:justify-between">
 								<h3 className="text-xl font-semibold text-zinc-900 dark:text-zinc-100 print:text-lg print:text-black">
-									Senior Software Architect
+									Principal Architect
 								</h3>
 								<span className="text-sm font-medium text-amber-700 dark:text-amber-300 print:text-gray-600">
 									2021 - Present
